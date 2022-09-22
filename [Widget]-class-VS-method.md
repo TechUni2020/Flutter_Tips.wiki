@@ -108,5 +108,4 @@ UIの組み方で少しmethodとclassでは違います。
 
 ・コード量が少なくなる
 
-https://qiita.com/naruogram/items/427b9b4fbc1b0aabc644
 参考元: https://qiita.com/b4tchkn/items/8d25e2a5c84c49b7848c
