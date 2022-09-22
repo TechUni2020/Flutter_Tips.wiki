@@ -24,4 +24,4 @@ https://user-images.githubusercontent.com/75286616/191774204-99f2adfb-c8bc-424c-
 
 https://snippet-generator.app/
 
-成尾のテンプレ: 
+成尾のテンプレ: https://github.com/TechUni2020/Flutter_Tips/blob/main/dart.json
