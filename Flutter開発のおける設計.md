@@ -1,6 +1,6 @@
 <img width="400" alt="スクリーンショット 2022-09-23 17 54 34" src="https://user-images.githubusercontent.com/75286616/191925619-70546ef9-e5a3-47c5-9d81-81db1764e3ee.png">
 
-### Dataレイヤー
+## Dataレイヤー
 
 これは単にデータを取得するレイヤーです。 基本的にデータを取得する以外の処理は書きません。
 
@@ -17,7 +17,8 @@ return hogehoge;
 
 ```
 
-### Domainレイヤー
+## Domainレイヤー
+
 
 UseCaseというカプセル(抽象クラスを利用)で統一する。
 
