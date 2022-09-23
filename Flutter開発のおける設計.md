@@ -77,7 +77,7 @@ class HogeState extends StateNotifier<HogeModel> {
 
 UIレイヤーでは先ほど用意したStateを購読します。
 
-```
+```dart
 class HogePage extends HookConsumerWidget {
   const HogePage({
     Key? key,
