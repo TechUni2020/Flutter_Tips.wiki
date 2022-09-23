@@ -85,7 +85,7 @@ class HogePage extends HookConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-  final user = ref.watch(hogeStateProvider);
+  final hoge = ref.watch(hogeStateProvider);
 
     return ...以下省略;
   }
